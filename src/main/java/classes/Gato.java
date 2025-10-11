@@ -1,17 +1,21 @@
 package classes;
 
-public class Gato {
-    private String nome;
-    private int idade;
+public class Gato extends Animal {
     private String raca;
 
-    public Gato(String nome, String raca, int idade) {
-        this.nome = nome;
-        this.raca = raca;
-        this.idade = idade;
+
+    @Override
+    public void alimentar(){
+        super.alimentar();
+        System.out.println(super.getNome()+" Gostou Miaaau");
     }
 
-    public void mostrarDados () {
-        System.out.println("Nome: " + nome + "\nIdade: " + idade + "\nRaca: " + raca);
+    //Construtor de Cadastro
+    public Gato(String nome, String raca, int idade) {
+        super.setNome(nome);
+        super.setIdade(idade);
+        this.raca = raca;
     }
+
+
 }

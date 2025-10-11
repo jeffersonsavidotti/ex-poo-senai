@@ -1,5 +1,6 @@
 package org.example;
 import classes.Cachorro;
+import classes.Gato;
 
 public class Main {
     public static void main(String[] args) {
@@ -9,5 +10,7 @@ public class Main {
         dog1.setRaca("Golden");
         System.out.println(dog1.getNome() + "\n"+dog1.getIdade() + "\n"+dog1.getRaca());
 
+        Gato cat1 = new Gato("Miau", "vira-lata", 3);
+        cat1.mostrarDados();
     }
 }
